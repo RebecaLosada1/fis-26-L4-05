@@ -18,6 +18,8 @@ Los operadores de la central deberán poder consultar rápidamente la lista de r
 
 Esta funcionalidad permitirá mejorar la capacidad de respuesta ante incidentes y facilitar la comunicación entre la empresa de seguridad y los propietarios de las viviendas.
 
+---
+
 ## RF-03 – Registro de incidencias de seguridad
 **Descripción:**  
 El sistema deberá permitir registrar incidencias relacionadas con la seguridad de las urbanizaciones gestionadas por la empresa. Estas incidencias podrán originarse a partir de distintos eventos, como señales procedentes de sistemas de alarma instalados en las viviendas, llamadas telefónicas de residentes o detecciones realizadas por los vigilantes durante sus patrullas.
