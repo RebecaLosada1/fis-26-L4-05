@@ -18,3 +18,24 @@ Los operadores de la central deberán poder consultar rápidamente la lista de r
 
 Esta funcionalidad permitirá mejorar la capacidad de respuesta ante incidentes y facilitar la comunicación entre la empresa de seguridad y los propietarios de las viviendas.
 
+## RF-03 – Registro de incidencias de seguridad
+**Descripción:**  
+El sistema deberá permitir registrar incidencias relacionadas con la seguridad de las urbanizaciones gestionadas por la empresa. Estas incidencias podrán originarse a partir de distintos eventos, como señales procedentes de sistemas de alarma instalados en las viviendas, llamadas telefónicas de residentes o detecciones realizadas por los vigilantes durante sus patrullas.
+
+Cada incidencia deberá registrarse con información detallada, incluyendo fecha y hora de detección, tipo de incidencia, urbanización afectada, descripción del problema y estado actual de la incidencia. El sistema deberá permitir clasificar las incidencias según su naturaleza (intrusión, alarma falsa, problema técnico, emergencia médica, etc.) con el fin de facilitar su gestión y análisis posterior.
+
+El registro adecuado de incidencias constituye una función crítica del sistema, ya que permite documentar las actuaciones realizadas y coordinar la respuesta operativa de la empresa.
+
+---
+
+## RF-04 – Gestión del ciclo de vida de las incidencias
+**Descripción:**  
+El sistema deberá permitir gestionar el ciclo de vida completo de cada incidencia registrada, desde su detección inicial hasta su resolución final. Para ello, cada incidencia deberá disponer de un estado que refleje su situación actual dentro del proceso de gestión (por ejemplo: registrada, en proceso, vigilante asignado, resuelta o cerrada).
+
+Los operadores de la central deberán poder actualizar el estado de una incidencia a medida que se desarrollen las actuaciones necesarias para su resolución. Además, el sistema deberá registrar todas las actualizaciones realizadas, incluyendo la fecha, el operador responsable y cualquier comentario o información adicional.
+
+Esta funcionalidad permitirá mantener una trazabilidad completa de la gestión de incidentes y facilitar la supervisión del servicio prestado por la empresa.
+
+---
+
+
