@@ -1,0 +1,52 @@
+## 6. Requisitos de Información (RI)
+
+Los requisitos de información describen los datos que el sistema debe almacenar para permitir la prestación de los servicios definidos.
+
+### RI 01 — Información de urbanizaciones
+El sistema deberá almacenar, para cada urbanización:
+* **Identificador único**
+* **Nombre**
+* **Dirección general**
+* **Número de viviendas**
+* **Contrato asociado**
+* **Tiempos de respuesta comprometidos**
+
+### RI 02 — Información de residentes
+El sistema deberá almacenar, para cada residente:
+* **Nombre completo**
+* **DNI/NIE**
+* **Vivienda asociada**
+* **Urbanización**
+* **Lista de teléfonos de contacto activos**
+
+### RI 03 — Información de empleados
+El sistema deberá almacenar, para cada empleado:
+* **Nombre completo**
+* **DNI**
+* **Fecha de nacimiento**
+* **Domicilio**
+* **Teléfonos de contacto**
+* **Categoría profesional**
+* **Fecha de alta**
+* **Estado laboral** (activo, baja, vacaciones, excedencia)
+
+### RI 04 — Información de vehículos
+El sistema deberá almacenar, para cada vehículo:
+* **Matrícula**
+* **Marca y modelo**
+* **Año de compra**
+* **Kilometraje total registrado**
+* **Estado operativo**
+
+### RI 05 — Información de incidencias
+El sistema deberá almacenar, para cada incidencia:
+* **Identificador único**
+* **Fecha y hora de creación**
+* **Tipo de incidencia**
+* **Descripción inicial**
+* **Ubicación**
+* **Persona que notifica**
+* **Vigilante asignado**
+* **Hora de llegada**
+* **Descripción de resolución**
+* **Hora de cierre**
