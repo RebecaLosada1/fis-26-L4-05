@@ -46,10 +46,10 @@ Proporcionar a los vigilantes una aplicación móvil que les permita recibir avi
 
 ---
 
-## OBJ-09 — Control de accesos y permisos
+## OBJ 09 — Control de accesos y permisos
 Garantizar que cada tipo de usuario acceda únicamente a las **funcionalidades y datos necesarios según su rol** dentro de la organización.
 
 ---
 
-## OBJ-10 — Escalabilidad del negocio
+## OBJ 10 — Escalabilidad del negocio
 Permitir que **GesSec** pueda ampliar el número de urbanizaciones gestionadas **sin incrementar proporcionalmente la carga administrativa**.
