@@ -16,7 +16,7 @@ Para facilitar la gestión del sistema y evitar repetir funcionalidades, se ha u
 
 ---
 
-## Justificación de las Relaciones <<include>> y <<extend>>
+## Justificación de las Relaciones include y extend
 
 Las relaciones de dependencia se han utilizado para organizar mejor las funcionalidades y representar cómo funcionan realmente los procesos del sistema según las reglas de negocio (RN) y los requisitos de información (RI).
 
