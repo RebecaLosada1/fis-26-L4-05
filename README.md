@@ -3,8 +3,8 @@
 **Equipo:** fis-26-L4-05
 **Integrantes:**
 
-* Integrante 1: Pablo Martín González (@pabmart2)
-* Integrante 2: Luis Antón (@luianto)
+* Integrante 1: Luis Antón (@luianto)
+* Integrante 2: Pablo Martín González (@pabmart2)
 * Integrante 3: Rebeca Losada Ventureira (@reblosa)
 
 ## Índice del ERS
