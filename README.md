@@ -1,10 +1,11 @@
-#ESPECIFICACIÓN DE REQUISITOS DEL SOFTWARE (ERS)
+# ESPECIFICACIÓN DE REQUISITOS DEL SOFTWARE (ERS)
 **Proyecto:** Gestión de Incidencias y Vigilancia GesSec
 **Equipo:** fis-26-L4-05
 **Integrantes:**
-* Integrante 1: Rebeca Losada Ventureira (@reblosa)
-* Integrante 2: Pablo Martín González (@pabmart2)
-* Integrante 3: Luis Antón (@luianto)
+
+* Integrante 1: Pablo Martín González (@pabmart2)
+* Integrante 2: Luis Antón (@luianto)
+* Integrante 3: Rebeca Losada Ventureira (@reblosa)
 
 ## Índice del ERS
 
