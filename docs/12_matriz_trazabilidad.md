@@ -1,7 +1,7 @@
 # 12. Matriz de Trazabilidad entre Requisitos Funcionales y Casos de Uso
 
-La siguiente tabla refleja la relación entre los Requisitos Funcionales (RF) definidos en el
-punto 5 y los Casos de Uso (CU) descritos en los puntos 10 y 11. Una marca (✓) indica que
+Esta tabla refleja la relación entre los Requisitos Funcionales (RF) definidos en el
+punto 5 y los Casos de Uso (CU) descritos en los puntos 10 y 11. El tick (✓) indica que
 el caso de uso contribuye a satisfacer el requisito funcional correspondiente.
 
 | Requisito Funcional                        | CU-01 | CU-02 | CU-03 | CU-04 | CU-05 | CU-06 |
