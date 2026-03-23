@@ -1,34 +1,27 @@
-# Actores del Sistema - GesSec S.L.
+# 9. Definición de Actores del Sistema
 
-Este documento presenta los actores que forman parte del sistema de seguridad de GesSec S.L., explicando su rol y su relación con la plataforma según la información recopilada.
+## 9.1. Actores Principales
 
----
+**Empleado (General):** Es el actor base del sistema del que heredan todos los trabajadores de la empresa, permitiendo que todos compartan la funcionalidad común de autenticación para acceder de forma segura a la plataforma.
 
-## 1. Actores Internos (Equipo GesSec)
+**Vigilante:** Es el usuario que opera desde la aplicación móvil en campo, encargado de recibir y confirmar alertas, reportar sus movimientos, registrar el kilometraje de los vehículos y cerrar los informes de las incidencias una vez resueltas.
 
-### 1.1.**Dirección General**
-Representa el liderazgo estratégico y la visión comercial de la organización. Su rol se centra en supervisar la evolución de la empresa apoyándose en el análisis de informes de rendimiento y gestión de incidencias en cada urbanización. Su propósito principal es asegurar el cumplimiento de los contratos y ofrecer transparencia a las comunidades de propietarios.
+**Operador de Central:** Gestiona la operativa desde la consola web, atendiendo las llamadas de los residentes para identificarles, registrando sus datos si es necesario, y derivando las incidencias manualmente al vigilante que mejor pueda atender el aviso.
 
-### 1.2.**Jefatura de Seguridad**
-Se encarga de la coordinación de operaciones y la planificación de la logística del servicio. Administra el sistema, gestiona las altas de los vigilantes, los vehículos y la organización de los turnos cada semana. Su objetivo es lograr una organización que evite conflictos de asignación y asegure que los servicios contratados se están llevando a cabo.
+**Jefe de Seguridad:** Responsable de configurar los parámetros técnicos de cada urbanización y de planificar los cuadrantes semanales de trabajo, supervisando además que el rendimiento de todo el equipo se ajuste a los objetivos marcados.
 
-### 1.3.**Operadora de Central**
-Este actor se encarga principalmente de la atención al cliente y la gestión ágil en las emergencias. Utiliza una plataforma web en tiempo real para identificar a los residentes por su número telefónico, registrar incidencias y asignar de inmediato al vigilante más adecuado según la situación. Es muy importante para reducir los tiempos de respuesta y centralizar toda la comunicación operativa del grupo.
+**Responsable de RRHH:** Se encarga de la administración del personal, manteniendo sus expedientes al día, gestionando las vacaciones o bajas para bloquear disponibilidad en el cuadrante y consultando el historial de intervenciones para evaluar el desempeño.
 
-### 1.4.**Vigilante de Seguridad**
-Esta formado por el personal de servicio en las urbanizaciones y las patrullas. Gestiona su labor desde una aplicación móvil Android donde recibe alertas oficiales, confirma su llegada al lugar de los hechos y completa el reporte detallado de cada intervención. Este sistema permite digitalizar su actividad y asegurar que reciba instrucciones precisas y fiables.
+**Director General:** Perfil estratégico que accede al sistema principalmente para extraer informes globales de rendimiento, analizando la rentabilidad y la calidad del servicio ofrecido por la empresa en todas sus urbanizaciones.
 
-### 1.5.**Responsable de Recursos Humanos**
-Este actor de RRHH se ocupa de la administración de personal. Su tarea consiste en supervisar los expedientes laborales, controlar las vacaciones o bajas y vigilar que las habilitaciones profesionales de la plantilla estén al día. Su propósito es mantener la base de datos de personal actualizada para ayudar a la Jefaturacon la planificación operativa.
+**Presidente de la Comunidad:** Actor externo que representa al cliente final y tiene acceso restringido al sistema, permitiéndole consultar únicamente el historial de incidencias que han ocurrido en su propia urbanización.
 
----
+## 9.2. Actores Secundarios
 
-## 2. Entorno y Colaboradores Externos
+**Sistema de Alarmas:** Dispositivo técnico externo que actúa como sensor de intrusión o de incendios, disparando de forma automática una nueva incidencia en el sistema sin que sea necesaria la intervención humana.
 
-### 2.1.**Residente (Cliente)**
-Es el usuario final de los servicios de seguridad en las urbanizaciones. Se comunica principalmente a través del teléfono para informar sobre alarmas, accidentes o situaciones que puedan tener que tenerse en cuenta. A futuro, se planea que los Presidentes de la Comunidad puedan acceder directamente al sistema para consultar informes o el historial de seguridad de su urbanización.
+**Reloj del Sistema:** Es un servicio interno de monitorización que controla los tiempos de respuesta; si un vigilante no confirma una alerta en el plazo máximo de 2 minutos, este actor notifica al sistema para que se tome una medida correctiva.
 
-### 2.2.**Sistemas de Seguridad**
-Este actor abarca desde los dispositivos automáticos de detección, como sensores de humo, perímetros por GPS o hasta detectores de intrusos. Estos sistemas generan alertas de forma autónoma que llegan a la plataforma, con el propósito de hacer más rápida la creación de incidencias críticas en la central y permitir una respuesta inmediata por parte del equipo.
+**Sistema de Notificaciones:** Es el servicio técnico que actúa como puente de comunicación, enviando las alertas push a los dispositivos móviles de los vigilantes para que reciban la información de las nuevas incidencias al instante.
 
-
+**Sistema GPS (Google Maps):** Proveedor de servicios geográficos que aporta al sistema la cartografía y el cálculo de rutas óptimas, facilitando que el vigilante localice y llegue con rapidez al lugar exacto del incidente.
