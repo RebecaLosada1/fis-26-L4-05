@@ -1,18 +1,24 @@
 # 12. Matriz de Trazabilidad entre Requisitos Funcionales y Casos de Uso
 
-Esta tabla refleja la relación entre los Requisitos Funcionales (RF) definidos en el
-punto 5 y los Casos de Uso (CU) descritos en los puntos 10 y 11. El tick (✓) indica que
-el caso de uso contribuye a satisfacer el requisito funcional correspondiente.
-
-| Requisito Funcional                        | CU-01 | CU-02 | CU-03 | CU-04 | CU-05 | CU-06 |
-|--------------------------------------------|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-| RF-01 Gestión de residentes y viviendas    |       |   ✓   |   ✓   |       |       |       |
-| RF-02 Gestión de plantilla de patrulla     |       |       |       |       |       |       |
-| RF-03 Gestión de ausencias y vacantes      |       |       |       |       |       |       |
-| RF-04 Planificación de patrullas           |       |       |       |       |       |       |
-| RF-05 Recepción automática de llamadas     |   ✓   |   ✓   |       |       |       |       |
-| RF-06 Integración de alertas automáticas   |       |       |       |       |       |   ✓   |
-| RF-07 Registro y clasificación de incidencias |  ✓  |       |       |       |   ✓   |   ✓   |
-| RF-08 Asignación de vigilantes a incidencias |     |       |       |   ✓   |   ✓   |       |
-| RF-09 Seguimiento de incidencias           |       |       |       |   ✓   |   ✓   |       |
-| RF-10 Generación de informes               |       |       |       |       |       |       |
+| Casos de Uso (CU) | RF-01: Gestión de residentes y viviendas | RF-02: Gestión de plantilla de patrulla | RF-03: Gestión de ausencias y vacantes | RF-04: Planificación de patrullas | RF-05: Recepción automática de llamadas | RF-06: Integración de alertas automáticas | RF-07: Registro y clasificación de incidencias | RF-08: Asignación de vigilantes a incidencias | RF-09: Seguimiento de incidencias | RF-10: Generación de informes |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **CU-01** Abrir Incidencia | | | | | ✓ | | ✓ | | | |
+| **CU-02** Identificar Residente | ✓ | | | | ✓ | | | | | |
+| **CU-03** Registrar Datos Residente | ✓ | | | | | | | | | |
+| **CU-04** Derivar Incidencia | | | | | | | | ✓ | ✓ | |
+| **CU-05** Autoasignar Incidencia | | | | | | | ✓ | ✓ | ✓ | |
+| **CU-06** Abrir Incidencia (Auto) | | | | | | ✓ | ✓ | | | |
+| **CU-07** Confirmar Recepción | | | | | | | | ✓ | ✓ | |
+| **CU-08** Visualizar Ruta GPS | | | | | | | | | ✓ | |
+| **CU-09** Registrar Cambio de Estado | | | | | | | | | ✓ | |
+| **CU-10** Finalizar Incidencia | | | | | | | ✓ | | ✓ | |
+| **CU-11** Registrar Kilometraje | | | | | | | | | ✓ | |
+| **CU-12** Gestionar Dist. Semanal | | | | ✓ | | | | | | |
+| **CU-13** Verificar Disponibilidad | | | ✓ | ✓ | | | | | | |
+| **CU-14** Configurar Urbanización | ✓ | | | | | ✓ | | | | |
+| **CU-15** Gestionar Expediente | | ✓ | | | | | | | | |
+| **CU-16** Gestionar Vacaciones | | | ✓ | | | | | | | |
+| **CU-17** Consultar Historial Vig. | | ✓ | | | | | | | | ✓ |
+| **CU-18** Consultar Inf. Rendimiento | | | | | | | | | | ✓ |
+| **CU-19** Consultar Inf. Urbanización | | | | | | | | | | ✓ |
+| **CU-20** Autenticarse | | | | | | | | | | |
