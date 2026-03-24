@@ -320,3 +320,40 @@
 | 2a | Sistema | Detecta que ya existe una incidencia abierta vinculada a esa alarma. |
 | 2b | Sistema | Descarta las señales duplicadas y registra únicamente un aviso adicional en la incidencia ya existente, sin crear incidencias redundantes. |
 
+## CU-10: Registrar resolución de incidencias
+
+| Campo | Descripción |
+|---|---|
+| **Identificador** | CU-10 |
+| **Nombre** |Registrar resolución de incidencias |
+| **Actores** | Vigilante |
+| **Descripción** | El Vigilante marca la incidencia como resuelta y rellena los campos necesarios. |
+| **Precondiciones** | Existencia de una incidencia abierta y el actor vigilante está correctamente autenticado. |
+| **Postcondiciones** | Se cierra correctamente la incidencia y se almacenan los datos en el historial de incidencias. |
+
+### Escenario Principal (Éxito — Registro exitoso)
+
+| Paso | Actor | Acción |
+|---|---|---|
+| 1 | Vigilante | Vigilante marca la opción de terminar incidencia. |
+| 2 | Sistema | Muestra los campos a rellenar sobre dicha incidencia . |
+| 3 | Vigilante | El vigilante rellena los campos con los datos correctamente. |
+| 4 | Sistema | Se pide confirmación al usuario. |
+| 5 | Vigilante | El usuario comprueba que los datos son correctos y pulsa en confirmar. |
+| 6 | Sistema | Se almacenan los datos y se añaden al historial de incidencias. |
+
+### Escenario Alternativo A: Datos erroneos introducidos
+
+| Paso | Actor | Acción |
+|---|---|---|
+| 1-4 | Vigilante y Sistema | Flujo normal de acontecimientos. |
+| 5a | Vigilante | Se da cuenta de que los datos introducidos no son correctos y le da a cancelar. Vuelve al paso 2. |
+| 2-6 | Sistema y Vigilante | Continúa como en el escenario principal. |
+
+### Escenario Alternativo B: Cancelación de la operación
+
+| Paso | Actor | Acción |
+|---|---|---|
+| 1-2 | Vigilante y Sistema | Flujo normal de acontecimientos. |
+| 3a | Vigilante | El usuario cancela la operación y finaliza el caso de uso. |
+
