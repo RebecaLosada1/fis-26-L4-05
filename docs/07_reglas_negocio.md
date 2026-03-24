@@ -25,5 +25,5 @@ Una incidencia asignada deberá ser confirmada por el vigilante en un **tiempo m
 ### RN 05 — Asociación residente-vivienda
 Todo residente deberá estar asociado **exactamente a una vivienda** dentro de una urbanización.
 
-### RN 06 — Vigilante habilitado
+### RN 06 — Vigilante habilitado (NUEVO)
 Todo vigilante necesita tener su habilitación profesional en vigor. Si está próxima a su caducidad debe llegar una notificación con suficiente antelación.

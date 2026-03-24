@@ -51,13 +51,13 @@ El sistema deberá almacenar, para cada incidencia:
 * **Descripción de resolución**
 * **Hora de cierre**
 
-### RI 06 - Información al presidente de la comunidad
+### RI 06 - Información al presidente de la comunidad (NUEVO)
 El sistema deberá almacenar, por cada informe mensual:
 * **Las incidencias registradas**
 * **Los tiempos de respuesta de dichas incidencias**
 * **Las alarmas disparadas**
 
-### RI 07 - Historial de incidencias
+### RI 07 - Historial de incidencias (NUEVO)
 El sistema deberá almacenar, por cada vigilante:
 * **El número de incidencias que se ha atendido por dicho vigilante**
 * **En que urbanizaciones han ocurrido las incidencias**
