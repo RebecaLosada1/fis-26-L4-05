@@ -17,7 +17,7 @@ Todos los casos de uso considerados en el sistema y realizados por los diferente
 * **CU-07 → Confirmar Recepción de Alerta:** Acción del vigilante para validar que ha recibido el aviso y que se dirige al lugar del suceso.
 * **CU-08 → Visualizar Ruta GPS:** Consulta opcional del mapa y la ruta más rápida desde la posición del vigilante hasta la incidencia.
 * **CU-09 → Registrar Cambio de Estado:** Notificación de los hitos temporales del vigilante como "en camino", "llegada" o "en curso".
-* **CU-10 → Finalizar Incidencia:** Cierre del caso mediante un informe breve que detalla la resolución y el fin de la emergencia.
+* **CU-10 → Finalizar Incidencia:** Cierre del caso mediante un informe breve que detalla la resolución y el fin de la emergencia. **CASO DE USO YA CONSIDERADO**
 * **CU-11 → Registrar Kilometraje:** Anotación de la lectura del cuentakilómetros del vehículo para el control de mantenimiento de la flota.
 * **CU-12 → Gestionar Distribución Semanal:** Planificación de los turnos de trabajo y asignación de vehículos a los vigilantes para la semana.
 * **CU-13 → Verificar Disponibilidad:** Validación automática de que el personal asignado no tenga bajas o vacaciones activas en RRHH.

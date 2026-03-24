@@ -9,7 +9,8 @@ Los requisitos no funcionales describen restricciones y propiedades de calidad q
 #### **A. Requisitos de Producto**
 
 ****Usabilidad****
-* **RNF 01 — Facilidad de uso en aplicación móvil:** La aplicación móvil deberá permitir registrar la resolución de una incidencia en un máximo de **5 interacciones** desde la pantalla principal.
+* **RNF 01 — Facilidad de registro de incidencias:** La aplicación móvil deberá permitir registrar la resolución de una incidencia en un máximo de **5 interacciones** desde la pantalla principal.
+* **RNF NUEVO — Facilidad de uso de la aplicación:** La aplicación deberá no ser de uso complejo. Incorporar una pantalla grande, botones claros y menus asencillos para la mejor usabilidad de aquellas personas que no tengan suficiente habilidad con las tecnologías. También deberá de poder funcionar sin cobertura.
 * **RNF 02 — Tiempo de aprendizaje:** Un vigilante deberá poder utilizar las funciones básicas del sistema tras un máximo de **2 horas de formación**.
 
 ****Eficiencia (Rendimiento)****
@@ -19,9 +20,15 @@ Los requisitos no funcionales describen restricciones y propiedades de calidad q
 ****Dependabilidad (Fiabilidad y disponibilidad)****
 * **RNF 05 — Disponibilidad del sistema:** El sistema deberá estar disponible al menos el **99,5 % del tiempo mensual**, excluyendo mantenimientos programados.
 * **RNF 06 — Recuperación ante fallos:** Tras una caída del sistema, el servicio deberá restablecerse en un tiempo máximo de **10 minutos** sin pérdida de datos confirmados.
+* **RNF NUEVO — Seguimiento de incidencias y comunicación con vigilantes:** Si un vigilante no responde en un tiempo de **2 minutos**, el sistema avisará para que se pueda asignar otro vigilante y una vez asignado le llegará una notificación a dicho vigilante.
 
 ****Seguridad****
-* **RNF 07 — Control de acceso:** El sistema deberá bloquear una cuenta tras **5 intentos fallidos** consecutivos de autenticación.
+* **RNF 07 — Control de acceso a la app:** El sistema deberá bloquear una cuenta tras **5 intentos fallidos** consecutivos de autenticación.
+* **RNF NUEVO — Control de acceso al sistema:**
+    * El **Jefe de seguridad** debe tener acceso a la configuración de las bajas/altas de vigilantes, asignación de patrullas y la posibilidad de ver todos los informes.
+    * Los **Operadores** solo tendrán acceso a lo que necesiten paa atender las llamas y las incidencias.
+    * Los **Vigilantes** solo tendrán acceso a su aplicación móvil.
+    * El **Personal de RRHH** solo tendrán acceso a la parte de gestión de personal.
 
 #### **B. Requisitos Organizacionales**
 

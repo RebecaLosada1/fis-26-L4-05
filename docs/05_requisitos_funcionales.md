@@ -46,14 +46,14 @@ Cada incidencia debe registrarse con información detallada, incluyendo fecha y 
 
 ---
 
-# RF 08 -– Asignación de vigilantes a incidencias 
+## RF 08 -– Asignación de vigilantes a incidencias 
 **Descripción:**  
 El sistema permite asignar un vigilante de patrulla a una incidencia registrada. Se mostrará los vigilantes en servicio en la urbanización de la incidencia, indicando el más cercano y si esta atendiendo otra incidencia o no. Se permitirá al operario elegir al mas adecuado dentro de cada situación. Una vez asignado se le notificará al vigilante en su dispositivo móvil.
 
 ---
 
 ## RF 09 -- Seguimiento de incidencias
-**Descripción**
+**Descripción:**
 El sistema debe permitir realizar el seguimiento de las incidencias una vez asignadas, permitiendo al vigilante confirmar la recepción de la incidencia, indicar el inicio del desplazamiento, la llegada al lugar y su resolución. Asimismo, el sistema debe registrar estos cambios de estado y permitir su visualización desde la central.
 
 ---
@@ -62,8 +62,26 @@ El sistema debe permitir realizar el seguimiento de las incidencias una vez asig
 **Descripción:**  
 El sistema debe generar los informes para la futura toma de decisiones. Los informes como mínimo deberán registrar el número de incidencias por urbanización y periodo de tiempo, el tiempo medio desde que se registra la incidencia hasta que el vigilante llega al lugar, el tiempo medio de resolución de las incidencias, número de llamadas recibidas por operador y las urbanizaciones con mayor actividad de alarmas.
 
+---
 
+## RF 11 -- Recepción de notificaciones (NUEVO)
+**Descripción:**    
+El sistema deberá emitir una notificación sonora lo suficientemente clara para que el responsable de su recepción sea consciente de ella.
 
+---
+
+## RF 12 -- Autenticación (NUEVO)
+**Descripción:**    
+El sistema deberá permitir a los usuarios autenticarse correctamente para acceder a sus diversas funciones por medio de credenciales.
+
+---
+
+## RF 13 -- Generación de informes de empleados (NUEVO)
+**Descripción:**    
+El sistema deberá proporcionar un informe con los siguientes datos de los empleados:
+* Datos personales: nombre, fecha de nacimiento, DNI, domicilio, teléfonos de contacto.
+* Datos laborales: fecha de alta en la empresa, categoría profesional, turno de preferencia.
+* Situación actual: activo, baja(médica o no), vacaciones, excedencia, etc.
 
 
 
