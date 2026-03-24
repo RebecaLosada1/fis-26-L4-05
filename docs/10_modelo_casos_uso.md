@@ -4,6 +4,31 @@ En este apartado se explica de forma general cómo se ha planteado el diseño de
 
 ---
 
+## Casos de uso
+
+Todos los casos de uso considerados en el sistema y realizados por los diferentes actores son los siguientes:
+
+* **CU-01 → Abrir Incidencia:** Creación manual de un reporte de emergencia por parte del operador ante una llamada o aviso.
+* **CU-02 → Identificar Residente:** Verificación en la base de datos de la identidad y domicilio del vecino que informa del incidente.
+* **CU-03 → Registrar Datos Residente:** Alta rápida de la información de contacto de un vecino si este no figura previamente en el sistema.
+* **CU-04 → Derivar Incidencia a un Vigilante:** Asignación de una emergencia activa al guardia más cercano o disponible para su intervención.
+* **CU-05 → Autoasignar Incidencia:** Registro de una intervención iniciada por el propio vigilante al detectar una anomalía en su patrulla.
+* **CU-06 → Abrir Incidencia (Auto):** Generación automática de una alerta en el sistema disparada por los sensores de humo o intrusión.
+* **CU-07 → Confirmar Recepción de Alerta:** Acción del vigilante para validar que ha recibido el aviso y que se dirige al lugar del suceso.
+* **CU-08 → Visualizar Ruta GPS:** Consulta opcional del mapa y la ruta más rápida desde la posición del vigilante hasta la incidencia.
+* **CU-09 → Registrar Cambio de Estado:** Notificación de los hitos temporales del vigilante como "en camino", "llegada" o "en curso".
+* **CU-10 → Finalizar Incidencia:** Cierre del caso mediante un informe breve que detalla la resolución y el fin de la emergencia.
+* **CU-11 → Registrar Kilometraje:** Anotación de la lectura del cuentakilómetros del vehículo para el control de mantenimiento de la flota.
+* **CU-12 → Gestionar Distribución Semanal:** Planificación de los turnos de trabajo y asignación de vehículos a los vigilantes para la semana.
+* **CU-13 → Verificar Disponibilidad:** Validación automática de que el personal asignado no tenga bajas o vacaciones activas en RRHH.
+* **CU-14 → Configurar Urbanización:** Definición de los perímetros GPS, tiempos de respuesta contratados y sensores de cada comunidad.
+* **CU-15 → Gestionar Expediente Empleado:** Mantenimiento de los datos personales, profesionales y categorías de cada trabajador.
+* **CU-16 → Gestionar Vacaciones:** Registro y control de los periodos de descanso, bajas médicas y permisos del personal de la empresa.
+* **CU-17 → Consultar Historial de Vigilante:** Revisión por parte de RRHH de las intervenciones pasadas de un empleado para evaluar su desempeño.
+* **CU-18 → Consultar Informe de Rendimiento:** Generación de estadísticas sobre tiempos de respuesta y calidad del servicio para directivos.
+* **CU-19 → Consultar Informe Urbanización:** Acceso del presidente al historial de seguridad y resolución de incidencias de su comunidad.
+* **CU-20 → Autenticarse:** Proceso de login para que los empleados accedan de forma segura según su nivel de permisos.
+
 ## Organización de Actores y Jerarquía
 
 Para facilitar la gestión del sistema y evitar repetir funcionalidades, se ha utilizado una generalización de actores tomando como base el actor **Empleado**.
