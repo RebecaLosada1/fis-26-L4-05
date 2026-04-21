@@ -77,3 +77,11 @@ El sistema deberá almacenar:
 
 * **La estructura de turnos: las horas en las que empiezan y acaban, la duración...**
 * **Las asignaciones hechas de vigilantes y vehículos.** 
+
+### RI 10 - Información sobre viviendas
+
+EL sistema tiene que tener la siguiente información sobre las viviendas:
+
+* **Id: Identificador único para cada vivienda.**
+* **Número de la vivienda respecto a la urbanización.**
+* **Residente(s) que habitan en la misma.**
