@@ -63,7 +63,7 @@ El sistema deberá almacenar, por cada vigilante:
 * **En que urbanizaciones han ocurrido las incidencias**
 * **Si ha habido algún problema con las incidecias atendidas**
 
- ### RI 08 - Información sobre alarmas
+### RI 08 - Información sobre alarmas
 
 El sistema deberá almacenar:
 
