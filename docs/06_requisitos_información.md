@@ -51,15 +51,29 @@ El sistema deberá almacenar, para cada incidencia:
 * **Descripción de resolución**
 * **Hora de cierre**
 
-### RI 06 - Información al presidente de la comunidad (NUEVO)
+### RI 06 - Información al presidente de la comunidad 
 El sistema deberá almacenar, por cada informe mensual:
 * **Las incidencias registradas**
 * **Los tiempos de respuesta de dichas incidencias**
 * **Las alarmas disparadas**
 
-### RI 07 - Historial de incidencias (NUEVO)
+### RI 07 - Historial de incidencias 
 El sistema deberá almacenar, por cada vigilante:
 * **El número de incidencias que se ha atendido por dicho vigilante**
 * **En que urbanizaciones han ocurrido las incidencias**
 * **Si ha habido algún problema con las incidecias atendidas**
 
+ ### RI 08 - Información sobre alarmas
+
+El sistema deberá almacenar:
+
+* **Alarmas de vivienda: Identificador, Tipo (intrusión o humo) y vivienda asociada.**
+* **Alarmas perimetrales: Identificación, ubicación y coordenadas GPS**
+
+
+### RI 09 - Información sobre los turnos, (planificativa).
+
+El sistema deberá almacenar:
+
+* **La estructura de turnos: las horas en las que empiezan y acaban, la duración...**
+* **Las asignaciones hechas de vigilantes y vehículos.** 
