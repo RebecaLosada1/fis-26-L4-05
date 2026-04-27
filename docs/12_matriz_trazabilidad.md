@@ -3,22 +3,22 @@
 | Casos de Uso (CU) | RF-01: Gestión de residentes y viviendas | RF-02: Gestión de plantilla de patrulla | RF-03: Gestión de ausencias y vacantes | RF-04: Planificación de patrullas | RF-05: Recepción automática de llamadas | RF-06: Integración de alertas automáticas | RF-07: Registro y clasificación de incidencias | RF-08: Asignación de vigilantes a incidencias | RF-09: Seguimiento de incidencias | RF-10: Generación de informes |RF-11: |RF-12: Generación de informes |RF-13: Generación de informes | RI-01 | RI-02 | RI-03 | RI-04 | RI-05 | RI-06 | RI-07 | RI-08 | RI-09 | RI-10 |
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | **CU-01** Abrir Incidencia | | | | | ✓ | | ✓ | | | | | | | ✓ | ✓ | | | ✓ | | | | | |
-| **CU-02** Identificar Residente | ✓ | | | | ✓ | | | | | |
-| **CU-03** Registrar Datos Residente | ✓ | | | | | | | | | |
-| **CU-04** Derivar Incidencia | | | | | | | | ✓ | ✓ | |
-| **CU-05** Autoasignar Incidencia | | | | | | | ✓ | ✓ | ✓ | |
-| **CU-06** Abrir Incidencia (Auto) | | | | | | ✓ | ✓ | | | |
-| **CU-07** Confirmar Recepción | | | | | | | | ✓ | ✓ | |
-| **CU-08** Visualizar Ruta GPS | | | | | | | | | ✓ | |
-| **CU-09** Registrar Cambio de Estado | | | | | | | | | ✓ | |
-| **CU-10** Finalizar Incidencia | | | | | | | ✓ | | ✓ | |
-| **CU-11** Registrar Kilometraje | | | | | | | | | ✓ | |
-| **CU-12** Gestionar Dist. Semanal | | | | ✓ | | | | | | |
-| **CU-13** Verificar Disponibilidad | | | ✓ | ✓ | | | | | | |
-| **CU-14** Configurar Urbanización | ✓ | | | | | ✓ | | | | |
-| **CU-15** Gestionar Expediente | | ✓ | | | | | | | | |
-| **CU-16** Gestionar Vacaciones | | | ✓ | | | | | | | |
-| **CU-17** Consultar Historial Vig. | | ✓ | | | | | | | | ✓ |
-| **CU-18** Consultar Inf. Rendimiento | | | | | | | | | | ✓ |
-| **CU-19** Consultar Inf. Urbanización | | | | | | | | | | ✓ |
-| **CU-20** Autenticarse | | | | | | | | | | |
+| **CU-02** Identificar Residente | ✓ | | | | ✓ | | | | | | | | | | ✓ | | | | | | | | ✓ |
+| **CU-03** Registrar Datos Residente | ✓ | | | | | | | | | | | | | | ✓ | | | | | | | | ✓ |
+| **CU-04** Derivar Incidencia | | | | | | | | ✓ | ✓ | | ✓ | | | ✓ | | ✓ | | ✓ | | | | ✓ | |
+| **CU-05** Autoasignar Incidencia | | | | | | | ✓ | ✓ | ✓ | | | | | | | ✓ | | ✓ | | | | | |
+| **CU-06** Abrir Incidencia (Auto) | | | | | | ✓ | ✓ | | | | ✓ | | | ✓ | | | | ✓ | | | ✓ | | ✓ |
+| **CU-07** Confirmar Recepción | | | | | | | | ✓ | ✓ | | | | | | | | | ✓ | | | | | |
+| **CU-08** Visualizar Ruta GPS | | | | | | | | | ✓ | | | | | | | | | | | | | | |
+| **CU-09** Registrar Cambio de Estado | | | | | | | | | ✓ | | | | | | | | | ✓ | | | | | |
+| **CU-10** Finalizar Incidencia | | | | | | | ✓ | | ✓ | | | | | | | ✓ | | ✓ | | ✓ | | | |
+| **CU-11** Registrar Kilometraje | | | | | | | | | ✓ | | | | | | | | ✓ | | | | | | |
+| **CU-12** Gestionar Dist. Semanal | | | | ✓ | | | | | | | | | | ✓ | | ✓ | ✓ | | | | | ✓ | |
+| **CU-13** Verificar Disponibilidad | | ✓ | ✓ | ✓ | | | | | | | | | | | | ✓ | | | | | | ✓ | |
+| **CU-14** Configurar Urbanización | ✓ | | | | | ✓ | | | | | | | | ✓ | | | | | | | ✓ | | ✓ |
+| **CU-15** Gestionar Expediente | | ✓ | | | | | | | | | | | ✓ | | | ✓ | | | | | | | |
+| **CU-16** Gestionar Vacaciones | | | ✓ | | | | | | | | | | | | | ✓ | | | | | | | |
+| **CU-17** Consultar Historial Vig. | | ✓ | ✓ | | | | | | | ✓ | | | ✓ | | | ✓ | | ✓ | | ✓ | | | |
+| **CU-18** Consultar Inf. Rendimiento | | | | | | | | | | ✓ | | | | | | ✓ | | ✓ | | | | | |
+| **CU-19** Consultar Inf. Urbanización | | | | | | | | | | ✓ | | | | ✓ | | | | ✓ | ✓ | | | | |
+| **CU-20** Autenticarse | | | | | | | | | | | | ✓ | | | | | | | | | | | |
