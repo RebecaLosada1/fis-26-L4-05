@@ -74,14 +74,8 @@ Los actores secundarios, situados en la parte derecha del diagrama, representan 
 
 ---
 
-## Nota 
-
-En el diagrama implementado a continuación puede apreciarse como el **CU-20 → Autenticarse:** no tiene ninguna relación `<<include>>`, cuando debería de tenerla para cada caso de uso que implique la participación de un actor principal con el sistema. Esto se debe a una decisión para evitar congestionar dicho diagrama con todas las relaciones que se formarían.
-
----
-
 ## Visualización del Modelo
 
 El diseño final consolidado puede consultarse en la siguiente imagen:
 
-![Diagrama de Casos de Uso GesSec](images/modelo_casos_uso.jpeg)
+![Diagrama de Casos de Uso GesSec](../images/modelo_casos_uso.jpeg)
