@@ -20,6 +20,7 @@ Se introduce como superclase para representar atributos comunes:
 Evita duplicación entre:
 - residentes
 - empleados  
+
 Y permite modelar correctamente a cualquier persona que interactúe con el sistema (incluyendo notificadores de incidencias externos).
 
 ---
@@ -231,4 +232,8 @@ Se han definido como tipos propios para:
 ---
 
 ## 10. Diagrama:
+
+El diagrama final se puede consultar en la siguiente imagen:
+
+![modelo_dominio](../images/modeloDominio.JPG)
 
