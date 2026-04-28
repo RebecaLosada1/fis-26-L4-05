@@ -53,7 +53,7 @@ Incluye información laboral:
 ##### `Vigilante`
 - Atributo: `habilitacionActiva`
 - Atiende incidencias
-- Trabaja en turnos
+- Trabaja en patrullas
 
 ##### `OperadorCentral`
 - Gestiona incidencias desde la central
@@ -125,7 +125,8 @@ Es el núcleo del sistema, ya que conecta:
 ### `Alarma` (superclase)
 
 - id  
-- tipo  
+- tipo
+- coordenadaGPS  
 
 ---
 
@@ -135,17 +136,25 @@ Es el núcleo del sistema, ya que conecta:
 - Asociada a una vivienda  
 
 ##### `AlarmaPerimetral`
-- Asociada a una urbanización  
-- Incluye coordenadas GPS  
+- Asociada a una zona perimetral  
+
+##### `AlarmaZonaComun`
+- Asociada a una zona común (piscina, polideportivo, etc)
 
 ### Justificación
 Uso de herencia para distinguir:
 - alarmas internas (viviendas)
-- alarmas externas (zonas comunes)
+- alarmas externas (zonas comunes y perimetrales)
 
 ---
 
 ## 6. Operativa del Servicio
+
+### `Patrulla`
+
+Agrupa a un vigilante y un vehiculo y se asocia a un turno
+
+-idPatrulla 
 
 ### `Turno`
 
@@ -156,8 +165,9 @@ Define el periodo de trabajo:
 - horaFin  
 
 ### Relaciones:
-- Un vigilante trabaja en turnos  
-- Puede tener un vehículo asignado  
+
+- Una patrulla se asigna a un turno  
+- Un turno se desarrolla en una urbanización 
 
 ---
 
@@ -169,7 +179,8 @@ Define el periodo de trabajo:
 - estado  
 
 ### Relación:
-- Se asigna a turnos  
+
+- Se asigna a patrullas  
 
 ---
 
@@ -201,6 +212,7 @@ El uso de enumeraciones mejora la claridad y evita errores.
 - Baja  
 - Vacaciones  
 - Excedencia  
+- Baja Medica
 
 ---
 
