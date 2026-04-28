@@ -28,7 +28,8 @@ El sistema deberá almacenar, para cada empleado:
 * **Teléfonos de contacto**
 * **Categoría profesional**
 * **Fecha de alta**
-* **Estado laboral** (activo, baja, vacaciones, excedencia)
+* **Estado laboral** (activo, baja, vacaciones, excedencia, baja médica)
+* **Días de habilitación** (en caso de vigilantes)
 
 ### RI 04 — Información de vehículos
 El sistema deberá almacenar, para cada vehículo:
@@ -68,7 +69,8 @@ El sistema deberá almacenar, por cada vigilante:
 El sistema deberá almacenar:
 
 * **Alarmas de vivienda: Identificador, Tipo (intrusión o humo) y vivienda asociada.**
-* **Alarmas perimetrales: Identificación, ubicación y coordenadas GPS**
+* **Alarmas perimetrales: Identificación, tipo y coordenadas GPS y zona perimetral asociada.**
+* **Alarmas zonas comunes: Identificación, tipo y coordenadas GPS y zona común asociada.**
 
 
 ### RI 09 - Información sobre los turnos, (planificativa).
@@ -76,7 +78,7 @@ El sistema deberá almacenar:
 El sistema deberá almacenar:
 
 * **La estructura de turnos: las horas en las que empiezan y acaban, la duración...**
-* **Las asignaciones hechas de vigilantes y vehículos.** 
+* **Las asignaciones de patrullas** 
 
 ### RI 10 - Información sobre viviendas
 
@@ -85,3 +87,12 @@ EL sistema tiene que tener la siguiente información sobre las viviendas:
 * **Id: Identificador único para cada vivienda.**
 * **Número de la vivienda respecto a la urbanización.**
 * **Residente(s) que habitan en la misma.**
+
+### RI 11 - Información sobre patrullas
+
+El sistema debe contener la siguiente información sobre las patrullas:
+
+* **Id de la patrulla**
+* **Urbanización asignada**
+* **Vigilante que la realiza**
+* **Vehículo asignado**
