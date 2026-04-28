@@ -23,6 +23,7 @@ Este índice presenta las secciones del documento de especificación de reqiusit
 10. [Modelo de Casos de Uso: Diagrama General](./docs/10_modelo_casos_uso.md)
 11. [Descripción de Casos de Uso (Incidencias)](./docs/11_descripcion_casos_uso.md)
 12. [Matriz de trazabilidad: RF vs Casos de Uso](./docs/12_matriz_trazabilidad.md)
+13. [Modelo de Dominio](./docs/13_modelo_dominio.md)
 
 ---
 
