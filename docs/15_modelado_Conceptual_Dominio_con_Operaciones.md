@@ -19,4 +19,4 @@ A partir de los diagramas de secuencia, las operaciones que deben integrarse en 
 
 
 
-![Diagrama de Clases Enriquecido](../images/DomainConceptualModel.png.png)
+![modelado dominio op](../images/DomainConceptualModel.png)
