@@ -24,8 +24,8 @@ Este índice presenta las secciones del documento de especificación de reqiusit
 11. [Descripción de Casos de Uso (Incidencias)](./docs/11_descripcion_casos_uso.md)
 12. [Matriz de trazabilidad: RF vs Casos de Uso](./docs/12_matriz_trazabilidad.md)
 13. [Modelo de Dominio](./docs/13_modelo_dominio.md)
-14. modelado de interacción
-15. modelado conceptual del dominio enriquecido con operaciones  
+14. [Modelado de interacción](./docs/14_modelado_interacción.md)
+15. [Modelado conceptual del dominio enriquecido con operaciones](./docs/15_modelado_Conceptual_Dominio_con_Operaciones.md)
 
 ---
 

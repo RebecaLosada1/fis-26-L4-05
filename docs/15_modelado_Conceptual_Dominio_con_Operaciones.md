@@ -20,3 +20,15 @@ A partir de los diagramas de secuencia, las operaciones que deben integrarse en 
 
 
 ![modelado dominio op](../images/DomainConceptualModel.png)
+
+
+**MODIFICACIÓN: AÑADIDO EL CASO DE USO 36: AÑADIR URBANIZACIÓN.
+* **Clase `Sistema` ** (como controlador o fachada):
+    * `introducirDatos()`
+    * `confirmar()`
+* **Clase `URBANIZACIÓN`**:
+    * `vinculaContrato()`
+    * `añadirZonaComún`
+    * `creaUrbanización`
+
+![modelado dominio op](../images/Domain_conceptual_model_class_diagram.png)
