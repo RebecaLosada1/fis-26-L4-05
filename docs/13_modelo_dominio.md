@@ -247,5 +247,5 @@ Se han definido como tipos propios para:
 
 El diagrama final se puede consultar en la siguiente imagen:
 
-![modelo_dominio](../images/modeloDominioEntrega2.png)
+![modelo_dominio](../images/modeloDominioEntrega3.jpg)
 

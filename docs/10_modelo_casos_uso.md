@@ -78,4 +78,4 @@ Los actores secundarios, situados en la parte derecha del diagrama, representan 
 
 El diseño final consolidado puede consultarse en la siguiente imagen:
 
-![Diagrama de Casos de Uso GesSec](../images/DiagramaCasosUsoProporcionado.png)
+![Diagrama de Casos de Uso GesSec](../images/diagramaCasosUsoEntrega3.jpg)
